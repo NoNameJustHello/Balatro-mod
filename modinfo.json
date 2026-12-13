@@ -1,0 +1,9 @@
+{
+  "id": "MyMod",
+  "name": "My Cool Balatro Mod",
+  "author": ["me"],
+  "description": "This is my really cool balatro mod. It has XChips and Reverse Tarots.",
+  "prefix": "MyMod22",
+  "main_file": "cool.lua",
+  "version": "1.0.0"
+}
