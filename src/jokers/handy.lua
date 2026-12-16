@@ -1,5 +1,6 @@
 SMODS.Joker {
     key = "handy",
+    -- atlas = "placeholders",
     pos = { x = 0, y = 0 },
     rarity = 2,
     blueprint_compat = true,

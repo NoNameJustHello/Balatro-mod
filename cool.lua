@@ -1,3 +1,11 @@
+-- SMODS.atlas{
+--     key = "placeholders",
+--     path = {
+--         ['default'] = "placeholders.png"
+--     },
+--     px = 71,
+--     py = 95
+-- }
 
 
 local jokers_src = SMODS.NFS.getDirectoryItems(SMODS.current_mod.path .. "src/jokers")
